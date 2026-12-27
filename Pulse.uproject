@@ -1,0 +1,6 @@
+{
+ "FileVersion":3, "EngineAssociation":"5.8", "Category":"Игры",
+ "Description":"UralRock Pulse — локальная ритм-игра и редактор",
+ "Modules":[{"Name":"Pulse","Type":"Runtime","LoadingPhase":"Default"}],
+ "Plugins":[{"Name":"AndroidFileServer","Enabled":false},{"Name":"UdpMessaging","Enabled":false},{"Name":"TcpMessaging","Enabled":false},{"Name":"EOSShared","Enabled":false}]
+}
